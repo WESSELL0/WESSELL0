@@ -23,7 +23,7 @@
 | **Two-Chen Exceptional Set on Sparse Square Targets (`6t² + 4`)**<br/>平方稀疏目标上的双陈素数幂次节省例外集 | **`+916`** | [`7d4ae00e`](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/7d4ae00ed603b3530580ed94dd15b9010e2db22d) | [`ChenSquareTargets.lean`](https://github.com/WESSELL0/goldbach-lean4-contributions/blob/main/proofs/goldbach/proofs/ChenSquareTargets.lean) |
 | **Explicit One-Sided Chebyshev ψ Upper Bound on `[10⁶, 10¹⁰]`**<br/>筛法区间 `[10⁶, 10¹⁰]` 上的显式 `ψ(x) - x ≤ 0.94√x` 上界 | **`+673`** | [`79a45b49`](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/79a45b49d2cc05d553937886b5477a94cc3f3156) | [`Taska93f61f6.lean`](https://github.com/WESSELL0/goldbach-lean4-contributions/blob/main/proofs/goldbach/proofs/Taska93f61f6c3eb4d1d76468480.lean) |
 
-👉 **Full Bilingual Archive & All 55 Commits / 完整双语档案与全部 55 笔提交**：[**`WESSELL0/goldbach-lean4-contributions`**](https://github.com/WESSELL0/goldbach-lean4-contributions)
+👉 **Full Preprint Paper (PDF) & 55-Commit Bilingual Archive / 论文 PDF 与全部 55 笔双语档案**：[**`WESSELL0/goldbach-lean4-contributions`**](https://github.com/WESSELL0/goldbach-lean4-contributions) · [**Download Paper (PDF)**](https://github.com/WESSELL0/goldbach-lean4-contributions/releases/download/paper-latest/paper.pdf)
 
 ---
 
