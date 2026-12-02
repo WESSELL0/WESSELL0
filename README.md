@@ -28,9 +28,11 @@
 
 ## 📦 Projects
 
+> ⭐ 觉得有用的话，给项目点个 Star 就是最大的支持。
+
 | 项目 | 简介 |
 |---|---|
-| [`goldbach-lean4-contributions`](https://github.com/WESSELL0/goldbach-lean4-contributions) | 论文 + 55 笔 Lean 4 证明的源码与溯源档案 |
+| ⭐ [`goldbach-lean4-contributions`](https://github.com/WESSELL0/goldbach-lean4-contributions) | 论文 + 55 笔 Lean 4 证明 + **AI 辅助形式化手册与检查工具** |
 | [`stock-intent`](https://github.com/WESSELL0/stock-intent) | 自然语言选股：沪深300真实数据，条件可编辑，逐项给出证据 |
 | [`nasdaq-quant-dashboard`](https://github.com/WESSELL0/nasdaq-quant-dashboard) | NASDAQ 量化分析看板 |
 | [`CopyBoard-macOS`](https://github.com/WESSELL0/CopyBoard-macOS) | 轻量 macOS 剪贴板管理器 |
